@@ -14,6 +14,8 @@ Recurring provider reports require data preparation, filtering, grouping, Excel 
 
 ## Technical Approach
 
+The automation framework combines Power Query for data preparation and Excel VBA for report generation, formatting, and distribution preparation. Automated processes are supported by reconciliation checks and human review before reports are distributed, helping maintain accuracy and reduce operational risk.
+
 - **Power Query:** Data preparation and transformation.
 - **Excel VBA:** Automated report generation and workflow execution.
 - **Outlook:** Draft-based distribution workflow, subject to confirmation of the specific implementation.
