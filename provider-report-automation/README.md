@@ -4,6 +4,10 @@
 
 A healthcare reporting automation initiative focused on reducing repetitive manual work in recurring provider reporting, improving consistency, and supporting controlled report distribution.
 
+## My Role
+
+I designed and implemented an AI-assisted reporting automation pilot using Power Query and Excel VBA to streamline recurring provider reporting workflows. My responsibilities included defining business rules, developing automation processes, validating report accuracy, and establishing human-review controls for report distribution.
+
 ## Business Problem
 
 Recurring provider reports require data preparation, filtering, grouping, Excel file generation, recipient verification, and distribution. Manual execution creates opportunities for inefficiency and inconsistent handling.
