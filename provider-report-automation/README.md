@@ -21,7 +21,11 @@ The automation framework combines Power Query for data preparation and Excel VBA
 - **Outlook:** Draft-based distribution workflow, subject to confirmation of the specific implementation.
 - **Human review:** Recipient verification and exception handling.
 
-## Validated Workflow — A1c Target List (R05)
+## Pilot Validation and Results
+
+Controlled pilot testing successfully validated five report-grouping scenarios and four distribution controls, including recipient matching, missing-contact handling, prevention of unintended email distribution, and exception tracking. These results demonstrate successful validation within the tested pilot scope; production efficiency improvements have not yet been independently measured.
+
+## Validated Workflows — Stars Target List (R01), Authorizations Report (R02)
 
 The workflow uses defined Pod Name grouping rules to generate reports at either the practice or pod level.
 
@@ -39,6 +43,7 @@ The workflow uses defined Pod Name grouping rules to generate reports at either 
 - Exception tracking: Passed.
 
 Testing was conducted within the organization's protected internal environment.
+These results confirm successful controlled pilot validation; production adoption, efficiency gains, and time savings have not yet been verified.
 
 ## Controls and Governance
 
